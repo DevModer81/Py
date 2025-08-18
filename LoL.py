@@ -3,18 +3,18 @@ import time
 
 cookies = {
     'modal-last-used-environment#ntldz': 'main',
-    'INGRESSCOOKIE': '1755480564.032.345.194470|9de6a539c14bab7f9073ed2b75abad44',
-    'ajs_anonymous_id': '681da95e-e731-4470-91cb-477079b12044',
-    'modal-session': 'se-kURrgQ8bBOyDA77Dxna4mR:xx-ZTDQYs2NozlYm8TRmcPy5k',
+    'INGRESSCOOKIE': '1755494545.624.342.960491|9de6a539c14bab7f9073ed2b75abad44',
+    'ajs_anonymous_id': '0948eaa6-8381-4fde-af3e-3bc7d8850926',
+    'modal-session': 'se-CvSGwkS1zDYdrjG8M0e3w6:xx-dJrd683B28wrWq2NVKwwgs',
     'modal-last-used-environment#zwztnks': 'main',
-    'modal-last-used-workspace': 'duydev9',
-    'ajs_user_id': 'us-Vr3WFGvCrdpBxd8ayWotbf; ph_phc_kkmXwgjY4ZQBwJ6fQ9Q6DaLLOz1bG44LtZH0rAhg1NJ_posthog=%7B%22distinct_id%22%3A%22us-Vr3WFGvCrdpBxd8ayWotbf%22%2C%22%24sesid%22%3A%5B1755480712600%2C%220198bacb-bc8c-7bb2-a665-fe14b1b68036%22%2C1755480571016%5D%2C%22%24epp%22%3Atrue%2C%22%24initial_person_info%22%3A%7B%22r%22%3A%22%24direct%22%2C%22u%22%3A%22https%3A%2F%2Fmodal.com%2Flogin%3Fnext%3D%252Fplayground%22%7D%7D',
+    'modal-last-used-workspace': 'kpham3071',
+    'ajs_user_id': 'us-Qahkpnzdr1TyjBWFElLgir; ph_phc_kkmXwgjY4ZQBwJ6fQ9Q6DaLLOz1bG44LtZH0rAhg1NJ_posthog=%7B%22distinct_id%22%3A%22us-Qahkpnzdr1TyjBWFElLgir%22%2C%22%24sesid%22%3A%5B1755494600000%2C%220198bba1-2165-773b-81a7-f7679797e55c%22%2C1755494556005%5D%2C%22%24epp%22%3Atrue%2C%22%24initial_person_info%22%3A%7B%22r%22%3A%22https%3A%2F%2Fwww.google.com%2F%22%2C%22u%22%3A%22https%3A%2F%2Fmodal.com%2Fsignup%22%7D%7D',
 }
 
 headers = {
     'accept': '*/*',
     'accept-language': 'en-US,en;q=0.9,vi;q=0.8',
-    'baggage': 'sentry-environment=production,sentry-release=302fe6a0cd1a4775af062b75e8f41512,sentry-public_key=d75f7cb747cd4fe8ac03973ae3d39fec,sentry-trace_id=73d56a46055d08160c5e96f5a3b36f55,sentry-sample_rand=sample_rand=0.8810991869301462',
+    'baggage': 'sentry-environment=production,sentry-release=302fe6a0cd1a4775af062b75e8f41512,sentry-public_key=d75f7cb747cd4fe8ac03973ae3d39fec,sentry-trace_id=b2d544a7634197078bed92b468d75d00,sentry-sample_rand=0.5626419061245141',
     'content-type': 'application/json',
     'origin': 'https://modal.com',
     'priority': 'u=1, i',
@@ -24,7 +24,7 @@ headers = {
     'sec-fetch-dest': 'empty',
     'sec-fetch-mode': 'cors',
     'sec-fetch-site': 'same-origin',
-    'sentry-trace': '5aa39f369720d7e2cabd6a0e1ed64c86-827f794d5c4dd3d1',
+    'sentry-trace': 'b2d544a7634197078bed92b468d75d00-8cecdc363c2ce999',
     'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
     # 'cookie': 'modal-last-used-environment#ntldz=main; INGRESSCOOKIE=1755431444.814.344.950606|9de6a539c14bab7f9073ed2b75abad44; ajs_anonymous_id=f990006e-8da0-4bf9-a472-4f60d92998d2; modal-session=se-T51jQwYwXKchogowaABnJp:xx-x2HEa7BSpKUWxGDSQn8mxV; modal-last-used-environment#zwztnks=main; modal-last-used-workspace=zwztnks; ajs_user_id=us-GklwEomd8PKY4k4nzjoYru; ph_phc_kkmXwgjY4ZQBwJ6fQ9Q6DaLLOz1bG44LtZH0rAhg1NJ_posthog=%7B%22distinct_id%22%3A%22us-GklwEomd8PKY4k4nzjoYru%22%2C%22%24sesid%22%3A%5B1755435480027%2C%220198b7de-5f13-7edd-97de-0b53929e93c4%22%2C1755431460626%5D%2C%22%24epp%22%3Atrue%2C%22%24initial_person_info%22%3A%7B%22r%22%3A%22%24direct%22%2C%22u%22%3A%22https%3A%2F%2Fmodal.com%2Fsignup%3Fnext%3D%252Fapps%22%7D%7D',
 }
@@ -39,7 +39,7 @@ json_data = {
     },
 }
 
-url = 'https://modal.com/api/playground/duydev9/run'
+url = 'https://modal.com/api/playground/kpham3071/run'
 delay = 30  
 
 def main():
